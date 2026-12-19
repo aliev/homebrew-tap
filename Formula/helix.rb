@@ -7,28 +7,28 @@
 class Helix < Formula
   desc "Post-modern modal text editor, with this fork's persistent undo"
   homepage "https://github.com/aliev/helix"
-  version "25.7.1-ali.2"
+  version "25.7.1-ali.4"
   license "MPL-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.2/helix-25.7.1-ali.2-aarch64-macos.tar.xz"
-      sha256 "29944f899d334f2bd012efa8224d95d32f58d71e8b790aae684d9638fe6ed4be"
+      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.4/helix-25.7.1-ali.4-aarch64-macos.tar.xz"
+      sha256 "b2668add7a65a10b7b8e38df78f2ef69e8b94c50fb4040e5524e47d3c829fdc9"
     end
     on_intel do
-      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.2/helix-25.7.1-ali.2-x86_64-macos.tar.xz"
-      sha256 "c2ec1b08c63ff39a22af210db1f4e1fee6ddc14cbb5a1549222442f89768a539"
+      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.4/helix-25.7.1-ali.4-x86_64-macos.tar.xz"
+      sha256 "3f230ee08b6309211d8ca75acbe63c2040b10c01edb5fff637cf89919a193c89"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.2/helix-25.7.1-ali.2-aarch64-linux.tar.xz"
-      sha256 "d1c53e54a17916c23fc1a5928fe2f1dedb0337edabb093ebec04aa3f553da1a7"
+      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.4/helix-25.7.1-ali.4-aarch64-linux.tar.xz"
+      sha256 "9c2633f062fa81e89aab99996d534e26f0954fc5374b2fbb145396364356ec4e"
     end
     on_intel do
-      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.2/helix-25.7.1-ali.2-x86_64-linux.tar.xz"
-      sha256 "4f2368896c8b19b2e5685a8c696dfff0df5c23c0011d8dad5df47986d14309f0"
+      url "https://github.com/aliev/helix/releases/download/25.7.1-ali.4/helix-25.7.1-ali.4-x86_64-linux.tar.xz"
+      sha256 "0a99ce40abb297344a5c7c86ecc8fd14a4f0ce54acc58a02f06d2532ccc41701"
     end
   end
 
